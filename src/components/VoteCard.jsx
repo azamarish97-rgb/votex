@@ -66,7 +66,10 @@ const VoteCard = ({ battle }) => {
                     <img
                         src={battle.photo_a}
                         alt="Photo A"
-                        className="h-44 w-full object-cover sm:h-72"
+                        draggable={false}
+                        onContextMenu={(e) => e.preventDefault()}
+                        onTouchStart={(e) => e.currentTarget.style.webkitTouchCallout = 'none'}
+                        className="h-44 w-full object-cover select-none sm:h-72"
                     />
 
                     <div className="p-3 text-center sm:p-5">
@@ -97,8 +100,11 @@ const VoteCard = ({ battle }) => {
                 <div className="overflow-hidden rounded-2xl border border-white/10 bg-slate-900">
                     <img
                         src={battle.photo_b}
-                        alt="Photo B"
-                        className="h-44 w-full object-cover sm:h-72"
+                        alt="Photo A"
+                        draggable={false}
+                        onContextMenu={(e) => e.preventDefault()}
+                        onTouchStart={(e) => e.currentTarget.style.webkitTouchCallout = 'none'}
+                        className="h-44 w-full object-cover select-none sm:h-72"
                     />
 
                     <div className="p-3 text-center sm:p-5">
